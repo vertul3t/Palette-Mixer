@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Mixer/Mixer.vcxproj" Id="e46fdc07-1c56-4b20-860d-6eb47f88432c" />
+</Solution>
